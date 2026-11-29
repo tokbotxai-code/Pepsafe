@@ -444,3 +444,9 @@ TikTok blokuje treści, które wyglądają na ułatwianie zakupu lub stosowania 
 ## Co tydzień nowa paczka aktualizacji (decyzja właściciela 25.11, obowiązuje stale)
 - Strona nie może stać bez zmian. **Co tydzień** (najlepiej we wtorkowej paczce) autopilot dodaje: 4–6 nowych substancji (`tools/dodaj.js` + `plusy.json`, `skutki-src` + `skutki-build.py`, `opisy.json`, `molekuly.js`, `rodziny.js`, tłumaczenia ES, `es.js --missing` = 0), 1–2 aktualności w `ALERTS` ze źródeł pierwotnych (openFDA, FDA, EMA, ClinicalTrials.gov; bez pewnego źródła nie dodajemy) i **nowy wpis w „Nowości / What's new”** na stronie głównej (`nowosci.json`: data, nazwy dodanych substancji z katalogu, liczba nowych alertów; widoczny jest najnowszy wpis, generuje go `whatsNew()` w `tools/v4.js`, EN/PL/ES).
 - Po zmianach: `audyt.js --nowe N`, `rodziny.js`, `zrodla.js`, `v4.js`, `es.js`, `szukaj.js`, `kontrola.js` (kod 0), `test-strony.js`, podgląd telefon 390 px + komputer 1280 px, po pushu sprawdzenie na żywo.
+
+
+## Praca nonstop (decyzja właściciela 29.11, obowiązuje stale)
+- Gdy jest lista zadań (np. top 50 pomysłów), po skończeniu jednej pozycji **od razu zaczynasz następną**, bez zatrzymywania się na raport i bez czekania na odpowiedź. Raport dajesz dopiero po całej liście albo gdy coś blokuje tylko właściciela (konto, klucz, płatność, kliknięcie w panelu).
+- Odpowiedź kończąca turę = praca stoi, więc nie kończ jej, dopóki zostają pozycje do zrobienia. Przy limicie 5 h ustaw `send_later` na odnowienie i wznów od miejsca, w którym stanąłeś.
+- Każda pozycja nadal wchodzi dopiero po sprawdzeniu w przeglądarce i na żywo; tempo nie obniża jakości.
