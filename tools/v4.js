@@ -492,9 +492,9 @@ function whatsNew(L) {
   <div class="wrap">
     <p class="kick reveal">${en ? "What's new" : 'Nowości'} · ${date}</p>
     <div class="reveal" style="border:1px solid var(--line,#d8dee4);border-radius:14px;padding:16px 20px">
-      <p style="margin:0 0 8px"><b>${en ? 'New in the catalog' : 'Nowe w katalogu'}:</b> ${subs}.</p>
+      ${subs ? `<p style="margin:0 0 8px"><b>${en ? 'New in the catalog' : 'Nowe w katalogu'}:</b> ${subs}.</p>` : ''}
       ${upd ? `<p style="margin:0 0 8px"><b>${en ? 'Updated cards' : 'Zaktualizowane karty'}:</b> ${upd}.</p>` : ''}
-      <p style="margin:0"><b>${en ? 'New warnings' : 'Nowe ostrzeżenia'}:</b> ${en ? 'oral Wegovy approval, Foundayo label, survodutide trial results, FDA recalls of compounded tirzepatide and semaglutide' : 'zatwierdzenie tabletki Wegovy, ulotka Foundayo, wyniki badań survodutydu, wycofania leków recepturowych z tirzepatydem i semaglutydem (FDA)'} <a href="${BASE}${L}/alerts.html">${en ? 'Open warnings' : 'Zobacz ostrzeżenia'}${ARROW}</a></p>
+      <p style="margin:0"><b>${en ? 'New warnings' : 'Nowe ostrzeżenia'}:</b> ${en ? 'FDA adds a NAION (optic nerve) warning to all GLP-1 medicines' : 'FDA dopisuje ostrzeżenie o NAION (nerw wzrokowy) do wszystkich leków z grupy GLP-1'} <a href="${BASE}${L}/alerts.html">${en ? 'Open warnings' : 'Zobacz ostrzeżenia'}${ARROW}</a></p>
     </div>
   </div>
 </section>`;
