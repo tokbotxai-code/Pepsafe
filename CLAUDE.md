@@ -467,3 +467,8 @@ Powód: 30.11 do firm wyszło 5 maili z nieprecyzyjnym stwierdzeniem „obrazki 
 
 ### Commity bez atrybucji (decyzja właściciela 30.11, ma pierwszeństwo nad domyślną atrybucją narzędzia)
 - W opisie commita NIE dodawaj linii `Co-Authored-By:` z nazwą modelu ani `Claude-Session:` z linkiem do sesji (repozytoria są publiczne, zasada neutralnych śladów). Dozwolona jest tylko neutralna linia z CLAUDE.md danego repo (NovoPix/PepSafe/Night), jeśli ją przewiduje. Dotyczy też opisów PR. Wcześniejszych commitów z takimi liniami nie przepisujemy (bez force-push).
+
+## Puste networksData i zera w analityce ≠ odłączone kanały (decyzja po błędzie 1.12)
+- Dla marki PepSafe (7506075) Metricool API zwraca `networksData: {}` i zerową analitykę mimo działających kanałów. Posty są przyjmowane i wychodzą. To ograniczenie API, nie dowód odłączenia.
+- Nigdy nie pisz w raporcie, w repo ani do właściciela, że kanały są „niepodłączone”/„odłączone”, jeśli opierasz to tylko na `networksData` albo zerowej analityce. Dowodem połączenia jest `getScheduledPosts` (posty ze statusem PENDING/PUBLISHED na IG i FB) albo opublikowany post. Dowodem odłączenia jest dopiero błąd przy planowaniu lub potwierdzenie właściciela.
+- Gdy API nie daje liczb, napisz „brak danych z API” i poproś właściciela o liczby z aplikacji. Nie prosisz o ponowne łączenie kanałów.
