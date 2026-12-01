@@ -16,8 +16,8 @@ Właściciel pracuje na telefonie. Raporty po polsku, krótko, tylko wyniki.
 - Bez powtórek tematu z ostatnich 14 dni. Przed końcem pracy sprawdź plan dziś + 2 dni: puste okna, duplikaty, ERROR, ucięte opisy.
 
 ## Treść (twarde zasady)
-- Edukacja, fakty ze źródeł (FDA, EMA, badania), zero dawek i zachęt. Pełne nazwy leków dozwolone (GLP-1). Hashtagi 8–12, w tym nazwy leków.
-- Zakazane słowa: kup/buy, dawka/dose, wstrzyknąć/inject, fiolka/vial, sklep/shop, cykl, protokół/stack. Bez emotek 💉 i 🚫. Bez zdjęć fiolek, strzykawek.
+- Edukacja, fakty ze źródeł (FDA, EMA, badania). Pełne nazwy leków dozwolone (GLP-1). Hashtagi 8–12, w tym nazwy leków. Słowa typu dose/inject/vial i obrazy strzykawek są dozwolone (decyzja właściciela 1.12), o ile treść jest edukacyjna i opiera się na etykietach FDA/EMA i badaniach.
+- Nadal nie robimy: instrukcji dawkowania ani sposobu stosowania substancji niezatwierdzonych, wskazywania, gdzie kupić, zachęt do stosowania ani porad medycznych („Ask your doctor” przy tematach zdrowotnych). Linki do sklepów odpadają.
 - Pierwsze zdanie opisu to fakt lub ciekawostka, nie zakaz. Każdy opis kończy „More at pepsafe.info” i `#pepsafe`. Pierwszy komentarz: „💬 Got a question about this? Comment or send us a DM, we'll answer the best ones in a Q&A. More facts: link in bio / pepsafe.info”.
 - Wada zauważona przed publikacją = naprawiasz przed publikacją.
 
