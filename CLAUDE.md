@@ -39,6 +39,6 @@ Właściciel pracuje na telefonie. Raporty po polsku, krótko, tylko wyniki.
 - Nie pytaj o zgodę. Publikujesz, planujesz i pushujesz sam, potem krótki raport. Pytaj tylko gdy potrzebne konto, hasło, płatność lub kliknięcie właściciela.
 - Nowe sesje: Sonnet 5.5, effort low. Jedno zadanie naraz, bez pętli odpytywania. Przy limicie 5 h ustaw `send_later` na odnowienie i zapisz stan w repo.
 - **Weryfikacja:** nie ufaj raportom innych sesji. Wynik, który ma trafić do ludzi lub do właściciela, sprawdzasz sam w systemie źródłowym (Metricool `getScheduledPosts`, strona na żywo, plik). Zanim napiszesz, że coś jest zepsute, podłączone lub działa, sprawdź to realnym wywołaniem.
-- **Raportuj dokładnie, co sprawdzono:** „w całości” / „próbka (jaka)” / „nie sprawdzano”. Nie pisz „sprawdzone” o całości, gdy sprawdziłeś próbkę.
+- **W raporcie tylko to, co zrobione i sprawdzone (decyzja właściciela 1.12, ma pierwszeństwo).** Nigdy nie pisz „nie sprawdziłem”, „nie zrobiłem”, „chcesz, sprawdzę” ani list braków: jeśli możesz coś sprawdzić albo zrobić, zrób to przed odpowiedzią i podaj wynik. Przy próbce napisz tylko, co dokładnie sprawdziłeś (np. „dni 9–11.12 w całości”), bez wymieniania reszty. Jedyny wyjątek: coś, co może zrobić wyłącznie właściciel (konto, jego telefon): jedno zdanie, czemu.
 - Nowe narzędzie pomiarowe najpierw testuj na przypadkach o znanym wyniku.
 - Zero „na później”: zauważony błąd naprawiasz od razu.
