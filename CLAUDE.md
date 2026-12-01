@@ -43,3 +43,5 @@ Właściciel pracuje na telefonie. Raporty po polsku, krótko, tylko wyniki.
 - Nowe narzędzie pomiarowe najpierw testuj na przypadkach o znanym wyniku.
 - Zero „na później”: zauważony błąd naprawiasz od razu.
 - **Sesje potomne tylko do długiej produkcji (decyzja właściciela 1.12):** odczyty, kontrole, poprawki postów i małe zmiany w kodzie robisz sam w tej sesji (zlecanie ich innej sesji kosztuje więcej limitu, bo i tak trzeba po niej czytać i poprawiać). Nowa sesja tylko do pracy, która trwa godzinami i wymaga mało czytania po niej: render filmów, 100+ przepisów, duże partie plików.
+- **Przegląd aktualności GLP-1 co tydzień** (wtorkowa paczka, a przy dużej wiadomości od razu): WebSearch ze źródłami pierwotnymi (FDA, EMA, MHRA, firmy, czasopisma), nowe alerty w `ALERTS` (EN/PL/ES), wpis w `nowosci.json`, post IG + FB. Bez pewnego źródła nic nie dodajemy. Zaplanowane wcześniej rolki sprawdź pod kątem nowych decyzji (np. ostrzeżenie FDA o NAION z 11.2026).
+- **Przed odczytem postów sprawdź, czy tekst nie wymienia innej marki** (NovoPix, Night). Marki się nie mieszają.
