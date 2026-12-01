@@ -1,6 +1,5 @@
 # PepSafe: zasady (krótka wersja od 1.12.2026)
 
-Pełna stara wersja z historią decyzji: `docs/archiwum-claude-2026-12-01.md` (czytaj tylko gdy czegoś brakuje tutaj; wiele z niej jest nieaktualne).
 Właściciel pracuje na telefonie. Raporty po polsku, krótko, tylko wyniki.
 
 ## Kanały i marki
