@@ -49,8 +49,8 @@ h1{font:800 96px/1.02 "Inter Display",Inter;letter-spacing:-.02em}
 .pill{align-self:flex-start;font:800 36px Inter;padding:12px 28px;border-radius:999px;border:4px solid ${TONE[e.s]};color:${TONE[e.s]}}
 h3{font:700 28px Inter;letter-spacing:.1em;text-transform:uppercase;color:${TONE[e.s]};margin-bottom:10px}
 p{font:500 37px/1.36 Inter;color:#C9D6DD}
-.foot{position:absolute;left:80px;right:80px;bottom:70px;display:flex;justify-content:space-between;font:600 30px Inter;color:#93A4AF}
-.foot b{color:#3CCFA9}
+.foot{position:absolute;left:80px;right:80px;bottom:70px;display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;font:600 30px Inter;color:#93A4AF}
+.foot b{color:#3CCFA9;white-space:nowrap}
 </style></head><body><div class="glow"></div>
 <div class="brand"><svg width="56" height="56" viewBox="0 0 34 34"><path d="M6 24 L14 10 L22 22 L29 8" stroke="#93A4AF" stroke-width="2" fill="none"/><circle cx="6" cy="24" r="4.5" fill="#6FA3E8"/><circle cx="14" cy="10" r="4.5" fill="#3CCFA9"/><circle cx="22" cy="22" r="4.5" fill="#FF9A66"/><circle cx="29" cy="8" r="4.5" fill="#C58BE0"/></svg>PepSafe</div>
 <div class="wrap"><div class="cls">${esc(cls)}</div><h1>${esc(name)}</h1><div class="pill">${esc(status)}</div>
@@ -61,6 +61,21 @@ ${what ? `<div><h3>What it is</h3><p>${esc(what)}</p></div>` : ''}${how ? `<div>
 
 (async () => {
   const args = process.argv.slice(2), byName = args[0] === '--name' ? args[1] : null;
+  if (args[0] === '--v2') {
+    const want = new Set(args[1].split(','));
+    const br2 = await chromium.launch(), pg2 = await br2.newPage({ viewport: { width: 1080, height: 1350 } });
+    for (const e of D) {
+      const c = card(e); if (!c || !want.has(c.s)) continue;
+      const dir = path.join(root, 'tiktok', 'karta-' + c.s); if (!fs.existsSync(dir)) continue;
+      await pg2.setContent(c.html); await pg2.waitForTimeout(100);
+      const over = await pg2.evaluate(() => { const w = document.querySelector('.wrap'); return w.scrollHeight > w.clientHeight + 2; });
+      if (over) { console.log('too long, skipped:', c.name); continue; }
+      const png = path.join(dir, 'karta-v2.png'); await pg2.screenshot({ path: png });
+      execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', png, '-q:v', '2', path.join(dir, 'karta-v2.jpg')]); fs.unlinkSync(png);
+      console.log('v2:', c.name);
+    }
+    await br2.close(); return;
+  }
   const n = byName ? 1 : Number(args[0] || 8);
   const todo = [];
   for (const e of D) {
