@@ -3,7 +3,7 @@
 Właściciel pracuje na telefonie. Raporty po polsku, krótko, tylko wyniki.
 
 ## Kanały i marki
-- Metricool marka **7506075** (PepSafe), strefa Europe/London (zima offset +00:00). **Tylko Instagram + Facebook.** TikTok PepSafe usunięty 4.11: nic na TikTok.
+- Metricool marka **7506075** (PepSafe), strefa Europe/London (zima offset +00:00). **Kanały (decyzja właściciela 2.12): Instagram, Facebook, TikTok i YouTube** (TikTok wrócił, wcześniej usunięty 4.11). Nowe platformy (TikTok, YouTube) podłączone w Metricool dopiero po sprawdzeniu `getBrandSettings`; filmy (rolki) idą też tam, karty i story tylko IG/FB.
 - Tylko angielski, rynek UK/USA. Nigdy nie mieszaj marek (Night, NovoPix osobno).
 - `networksData: {}` i zerowa analityka dla tej marki to ograniczenie API, nie dowód odłączenia. Dowodem połączenia jest `getScheduledPosts` (PENDING/PUBLISHED). Gdy brak liczb: „brak danych z API” i prośba do właściciela o liczby z aplikacji.
 
