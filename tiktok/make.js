@@ -35,6 +35,11 @@ li:before{content:"";position:absolute;left:0;top:18px;width:30px;height:30px;bo
 .cta{font:900 110px/1 "Inter Display",Inter;color:#3CCFA9}
 .opts{display:flex;flex-direction:column;gap:28px}
 .opt{font:800 58px Inter;padding:30px 40px;border-radius:26px;background:#122027;border:4px solid #2A3E47;color:#E6EEF2}
+.vs{display:flex;gap:40px;justify-content:space-between}
+.vs>div{flex:1;display:flex;flex-direction:column;gap:34px;align-items:center;text-align:center}
+.vs h3{font:900 84px/1 "Inter Display",Inter;font-style:italic;text-transform:uppercase;text-shadow:0 6px 24px #000}
+.vs .l h3{color:#FF8A5C}.vs .r h3{color:#3CCFA9}
+.vs span{font:900 74px/1.1 "Inter Display",Inter;font-style:italic;text-shadow:0 6px 24px #000}
 .ask{font:700 44px/1.4 Inter;color:#9AD8C8;background:#0F2420;border:3px dashed #3CCFA9;border-radius:22px;padding:28px 36px}
 `;
 const logo = `<svg width="64" height="64" viewBox="0 0 34 34"><path d="M6 24 L14 10 L22 22 L29 8" stroke="#93A4AF" stroke-width="2" fill="none"/><circle cx="6" cy="24" r="4.5" fill="#6FA3E8"/><circle cx="14" cy="10" r="4.5" fill="#3CCFA9"/><circle cx="22" cy="22" r="4.5" fill="#FF9A66"/><circle cx="29" cy="8" r="4.5" fill="#C58BE0"/></svg>`;
@@ -52,10 +57,12 @@ function slide(s, i, n) {
   if (s.text) body += `<p>${esc(s.text)}</p>`;
   if (s.list) body += `<ul>${s.list.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
   if (s.opts) body += `<div class="opts">${s.opts.map(x => `<div class="opt">${esc(x)}</div>`).join('')}</div>`;
+  if (s.vs) body += `<div class="vs"><div class="l"><h3>${esc(s.vs.lh)}</h3>${s.vs.l.map(x => `<span>${esc(x)}</span>`).join('')}</div><div class="r"><h3>${esc(s.vs.rh)}</h3>${s.vs.r.map(x => `<span>${esc(x)}</span>`).join('')}</div></div>`;
   if (s.ask) body += `<div class="ask">${esc(s.ask)}</div>`;
   if (s.cta) body += `<div class="cta">${esc(s.cta)}</div>`;
+  const vsCss = '.wrap{left:60px;right:150px}';
   const feedCss = FEED ? `body{height:1350px}.wrap{top:190px;bottom:150px;right:90px}.foot{bottom:70px;right:90px}.big{font-size:260px}.chain{display:none}.page{right:90px}` : '';
-  return `<!doctype html><html><head><meta charset="utf-8"><style>${css}${feedCss}</style></head><body>
+  return `<!doctype html><html><head><meta charset="utf-8"><style>${css}${vsCss}${feedCss}</style></head><body>
 <div class="brand">${logo}<div>PepSafe<small>${esc(post.tagline || 'Fakty o peptydach, bez ściemy')}</small></div></div>
 ${n > 1 ? `<div class="page">${i + 1}/${n}</div>` : ''}<div class="wrap">${body}</div>
 ${s.foot ? `<div class="foot">${esc(s.foot)}</div>` : ''}${chain(i)}</body></html>`;
@@ -118,9 +125,12 @@ ${s.foot ? `<div class="foot">${esc(s.foot)}</div>` : ''}${chain(i)}</body></htm
   const dur = post.slides.map((s, i) => Math.max(s.seconds || 3.5, vo[i] ? vo[i].seconds + LEAD + TAIL : 0)), fade = 0.4, args = ['-y'];
   files.forEach((f, i) => args.push('-loop', '1', '-t', String(dur[i]), '-i', f));
   let filter = '', last = '[0:v]', off = 0;
+  // slow push-in on every slide so the picture is never static
+  files.forEach((f, i) => { filter += `[${i}:v]scale=1188:2112,zoompan=z='1+0.06*on/${Math.round(dur[i]*30)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[z${i}];`; });
+  last = '[z0]';
   for (let i = 1; i < files.length; i++) {
     off += dur[i - 1] - fade;
-    filter += `${last}[${i}:v]xfade=transition=fade:duration=${fade}:offset=${off.toFixed(2)}[v${i}];`; last = `[v${i}]`;
+    filter += `${last}[z${i}]xfade=transition=fade:duration=${fade}:offset=${off.toFixed(2)}[v${i}];`; last = `[v${i}]`;
   }
   filter += `${last}format=yuv420p[out]`;
   args.push('-filter_complex', filter, '-map', '[out]', '-r', '30', '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-movflags', '+faststart', path.join(dir, 'pepsafe-' + path.basename(dir) + '.mp4'));
