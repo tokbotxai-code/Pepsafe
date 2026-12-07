@@ -1,0 +1,46 @@
+{
+ "topic": "GIP and GLP-1 receptors",
+ "tagline": "Science, plainly",
+ "slides": [
+  {
+   "kicker": "Quick fact",
+   "title": "One drug hits two receptors.",
+   "hero": true,
+   "vo": "Tirzepatide works on two hormone receptors, not one.",
+   "seconds": 3.0
+  },
+  {
+   "vs": {
+    "lh": "GLP-1 only",
+    "l": [
+     "Semaglutide",
+     "Ozempic",
+     "Wegovy"
+    ],
+    "rh": "GIP + GLP-1",
+    "r": [
+     "Tirzepatide",
+     "Mounjaro",
+     "Zepbound"
+    ]
+   },
+   "vo": "Semaglutide, in Ozempic and Wegovy, activates the GLP-1 receptor. Tirzepatide, in Mounjaro and Zepbound, activates both the GIP and GLP-1 receptors.",
+   "seconds": 8
+  },
+  {
+   "kicker": "Why it matters",
+   "title": "Two targets, different pharmacology.",
+   "vo": "Two targets, different pharmacology, and different trial results.",
+   "seconds": 3.2
+  },
+  {
+   "kicker": "Check it yourself",
+   "title": "Facts with sources.",
+   "cta": "pepsafe.info",
+   "vo": "Facts with sources.",
+   "foot": "Educational content. Source: FDA labels. Questions? Comment or DM us.",
+   "seconds": 2.8
+  }
+ ],
+ "caption": "One drug, two receptors 🔬 Semaglutide (Ozempic, Wegovy) activates the GLP-1 receptor. Tirzepatide (Mounjaro, Zepbound) activates both GIP and GLP-1 receptors, per the FDA labels.\n\nMore at pepsafe.info\n\n#tirzepatide #semaglutide #mounjaro #zepbound #GLP1 #GIP #ozempic #wegovy #science #pepsafe"
+}
