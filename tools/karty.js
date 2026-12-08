@@ -90,8 +90,11 @@ ${what ? `<div><h3>What it is</h3><p>${esc(what)}</p></div>` : ''}${how ? `<div>
     const dir = path.join(root, 'tiktok', 'karta-' + c.s); fs.mkdirSync(dir, { recursive: true });
     await pg.setContent(c.html); await pg.waitForTimeout(100);
     // text must fit: if the column runs into the footer, the card is skipped rather than published cut off
-    const over = await pg.evaluate(() => { const w = document.querySelector('.wrap'); return w.scrollHeight > w.clientHeight + 2; });
-    if (over) { fs.rmSync(dir, { recursive: true }); console.log('too long, skipped:', c.name); continue; }
+    const fits = () => pg.evaluate(() => { const w = document.querySelector('.wrap'); return w.scrollHeight <= w.clientHeight + 2; });
+    let ok = await fits();
+    // long names and texts: retry once with smaller type before giving up
+    if (!ok) { await pg.addStyleTag({ content: 'h1{font-size:68px!important}p{font-size:30px!important}.wrap{gap:22px!important}.pill{font-size:30px!important}' }); ok = await fits(); }
+    if (!ok) { fs.rmSync(dir, { recursive: true }); console.log('too long, skipped:', c.name); continue; }
     const png = path.join(dir, 'karta.png'); await pg.screenshot({ path: png });
     execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', png, '-q:v', '2', path.join(dir, 'karta.jpg')]); fs.unlinkSync(png);
     fs.writeFileSync(path.join(dir, 'caption.txt'), c.caption + '\n');

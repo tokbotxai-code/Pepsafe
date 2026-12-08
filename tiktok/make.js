@@ -123,7 +123,7 @@ ${s.foot ? `<div class="foot">${esc(s.foot)}</div>` : ''}${chain(i)}</body></htm
   const LEAD = 0.35, TAIL = 0.55; // breathing room before and after each line
   // silent MP4: each slide shown for its own duration with a short crossfade
   const dur = post.slides.map((s, i) => Math.max(s.seconds || 3.5, vo[i] ? vo[i].seconds + LEAD + TAIL : 0)), fade = 0.4, args = ['-y'];
-  files.forEach((f, i) => args.push('-loop', '1', '-t', String(dur[i]), '-i', f));
+  files.forEach((f, i) => args.push('-loop', '1', '-framerate', '30', '-t', String(dur[i]), '-i', f));
   let filter = '', last = '[0:v]', off = 0;
   // slow push-in on every slide so the picture is never static
   files.forEach((f, i) => { filter += `[${i}:v]scale=1188:2112,zoompan=z='1+0.06*on/${Math.round(dur[i]*30)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30[z${i}];`; });
