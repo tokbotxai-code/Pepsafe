@@ -1,0 +1,46 @@
+{
+ "topic": "Mounjaro vs Zepbound",
+ "tagline": "Science, plainly",
+ "slides": [
+  {
+   "kicker": "Quick fact",
+   "title": "Same molecule: tirzepatide.",
+   "hero": true,
+   "vo": "Same molecule: tirzepatide.",
+   "seconds": 2.6
+  },
+  {
+   "vs": {
+    "lh": "Mounjaro",
+    "l": [
+     "Tirzepatide",
+     "Type 2 diabetes",
+     "Up to 15 mg weekly"
+    ],
+    "rh": "Zepbound",
+    "r": [
+     "Tirzepatide",
+     "Weight, sleep apnoea",
+     "Up to 15 mg weekly"
+    ]
+   },
+   "vo": "Mounjaro and Zepbound contain the same molecule, tirzepatide. Here is what differs.",
+   "seconds": 5
+  },
+  {
+   "kicker": "Why it matters",
+   "title": "Same drug, different labels.",
+   "vo": "Same drug, different labels.",
+   "seconds": 3
+  },
+  {
+   "kicker": "Check it yourself",
+   "title": "Facts with sources.",
+   "cta": "pepsafe.info",
+   "vo": "Facts with sources.",
+   "foot": "Educational content. Source: FDA labels. Questions? Comment or DM us.",
+   "seconds": 2.8
+  }
+ ],
+ "caption": "Mounjaro vs Zepbound 💉 Both contain tirzepatide, a GIP and GLP-1 receptor agonist. Per the FDA labels, Mounjaro is approved for type 2 diabetes, Zepbound for weight management and obstructive sleep apnoea in adults with obesity. Same drug, different labels.\n\nMore at pepsafe.info\n\n#tirzepatide #mounjaro #zepbound #GLP1 #GIP #eliLilly #FDA #diabetes #science #pepsafe"
+}

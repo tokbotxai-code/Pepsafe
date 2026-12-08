@@ -1,0 +1,46 @@
+{
+ "topic": "Byetta vs Bydureon",
+ "tagline": "Science, plainly",
+ "slides": [
+  {
+   "kicker": "Quick fact",
+   "title": "Same molecule. Different schedule.",
+   "hero": true,
+   "vo": "Same molecule. Different schedule.",
+   "seconds": 2.6
+  },
+  {
+   "vs": {
+    "lh": "Byetta",
+    "l": [
+     "Exenatide",
+     "Type 2 diabetes",
+     "Twice daily"
+    ],
+    "rh": "Bydureon",
+    "r": [
+     "Exenatide",
+     "Type 2 diabetes",
+     "Once weekly"
+    ]
+   },
+   "vo": "Both contain exenatide. Byetta is twice daily. Bydureon is once weekly.",
+   "seconds": 5
+  },
+  {
+   "kicker": "Why it matters",
+   "title": "Same molecule, different release, different schedule.",
+   "vo": "Same molecule, different release, different schedule.",
+   "seconds": 3
+  },
+  {
+   "kicker": "Check it yourself",
+   "title": "Facts with sources.",
+   "cta": "pepsafe.info",
+   "vo": "Facts with sources.",
+   "foot": "Educational content. Source: FDA labels. Questions? Comment or DM us.",
+   "seconds": 2.8
+  }
+ ],
+ "caption": "Byetta vs Bydureon: same molecule 💉 Both contain exenatide, a GLP-1 receptor agonist. Per the FDA labels, Byetta is dosed twice daily and Bydureon (extended release) once weekly. Same molecule, different release.\n\nMore at pepsafe.info\n\n#exenatide #byetta #bydureon #GLP1 #diabetes #FDA #peptides #science #education #pepsafe"
+}

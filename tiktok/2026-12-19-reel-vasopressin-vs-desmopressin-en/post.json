@@ -1,0 +1,46 @@
+{
+ "topic": "Vasopressin vs desmopressin",
+ "tagline": "Science, plainly",
+ "slides": [
+  {
+   "kicker": "Quick fact",
+   "title": "Natural hormone. Modified copy.",
+   "hero": true,
+   "vo": "Natural hormone. Modified copy.",
+   "seconds": 2.6
+  },
+  {
+   "vs": {
+    "lh": "Natural",
+    "l": [
+     "Original hormone",
+     "Raises pressure",
+     "Holds water"
+    ],
+    "rh": "Modified",
+    "r": [
+     "Lab-made copy",
+     "Less pressure effect",
+     "Holds water"
+    ]
+   },
+   "vo": "Desmopressin is a lab-made copy of vasopressin, the natural hormone.",
+   "seconds": 5
+  },
+  {
+   "kicker": "Why it matters",
+   "title": "A small change in structure shifts what a peptide does.",
+   "vo": "A small change in structure shifts what a peptide does.",
+   "seconds": 3
+  },
+  {
+   "kicker": "Check it yourself",
+   "title": "Facts with sources.",
+   "cta": "pepsafe.info",
+   "vo": "Facts with sources.",
+   "foot": "Educational content. Source: FDA labels. Questions? Comment or DM us.",
+   "seconds": 2.8
+  }
+ ],
+ "caption": "Vasopressin vs desmopressin 🔬 Desmopressin is a synthetic analogue of vasopressin. Per the FDA labels, vasopressin also raises blood pressure, while desmopressin acts mainly on water balance. A small change in structure shifts the effect.\n\nMore at pepsafe.info\n\n#vasopressin #desmopressin #hormones #peptides #pharmacology #FDA #science #medicine #education #pepsafe"
+}

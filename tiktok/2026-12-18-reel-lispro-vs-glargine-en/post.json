@@ -1,0 +1,46 @@
+{
+ "topic": "Lispro vs glargine",
+ "tagline": "Science, plainly",
+ "slides": [
+  {
+   "kicker": "Quick fact",
+   "title": "Two insulins. Two speeds.",
+   "hero": true,
+   "vo": "Two insulins. Two speeds.",
+   "seconds": 2.6
+  },
+  {
+   "vs": {
+    "lh": "Lispro",
+    "l": [
+     "Rapid-acting",
+     "Taken around meals",
+     "Starts in minutes"
+    ],
+    "rh": "Glargine",
+    "r": [
+     "Long-acting",
+     "Once daily",
+     "Steady, no peak"
+    ]
+   },
+   "vo": "Insulin lispro and insulin glargine are both insulins, but they act at different speeds.",
+   "seconds": 5
+  },
+  {
+   "kicker": "Why it matters",
+   "title": "Different insulin analogues, different time courses.",
+   "vo": "Different insulin analogues, different time courses.",
+   "seconds": 3
+  },
+  {
+   "kicker": "Check it yourself",
+   "title": "Facts with sources.",
+   "cta": "pepsafe.info",
+   "vo": "Facts with sources.",
+   "foot": "Educational content. Source: FDA labels. Questions? Comment or DM us.",
+   "seconds": 2.8
+  }
+ ],
+ "caption": "Lispro vs glargine 💉 Both are insulin analogues. Per the FDA labels, insulin lispro is rapid-acting and used around meals. Insulin glargine is long-acting with a relatively flat profile. Two insulins, two speeds.\n\nMore at pepsafe.info\n\n#insulin #lispro #glargine #diabetes #peptides #FDA #pharmacology #science #education #pepsafe"
+}

@@ -1,0 +1,46 @@
+{
+ "topic": "Peptide vs protein",
+ "tagline": "Science, plainly",
+ "slides": [
+  {
+   "kicker": "Quick fact",
+   "title": "Peptide or protein? It is about length.",
+   "hero": true,
+   "vo": "Peptide or protein? It is about length.",
+   "seconds": 2.6
+  },
+  {
+   "vs": {
+    "lh": "Peptide",
+    "l": [
+     "Short chain",
+     "Oxytocin: 9",
+     "Glucagon: 29"
+    ],
+    "rh": "Protein",
+    "r": [
+     "Long chain",
+     "Folded shape",
+     "Albumin: 585"
+    ]
+   },
+   "vo": "Peptides and proteins are both chains of amino acids. The difference is mainly length.",
+   "seconds": 5
+  },
+  {
+   "kicker": "Why it matters",
+   "title": "Same building blocks, different scale.",
+   "vo": "Same building blocks, different scale.",
+   "seconds": 3
+  },
+  {
+   "kicker": "Check it yourself",
+   "title": "Facts with sources.",
+   "cta": "pepsafe.info",
+   "vo": "Facts with sources.",
+   "foot": "Educational content. Source: biochemistry references. Questions? Comment or DM us.",
+   "seconds": 2.8
+  }
+ ],
+ "caption": "Peptide vs protein 🧬 Both are chains of amino acids. Peptides are short, like oxytocin (9) and glucagon (29). Proteins are longer and fold into complex shapes, like albumin (585). Same building blocks, different scale.\n\nMore at pepsafe.info\n\n#peptides #protein #aminoacids #oxytocin #glucagon #biochemistry #science #education #learnontiktok #pepsafe"
+}
