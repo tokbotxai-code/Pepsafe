@@ -14,6 +14,7 @@ Właściciel pracuje na telefonie. Raporty po polsku, krótko, tylko wyniki.
 - Filmy z lektorem: `node tiktok/make.js tiktok/<folder>`, 3–5 slajdów, 7–15 s, pierwsze zdanie to haczyk.
 - Reklam: max 1 na platformę na tydzień (FB środa 14:15, IG sobota 20:15). Bez gwarancji zwrotu, opinie tylko prawdziwe i zatwierdzone.
 - Bez powtórek tematu z ostatnich 14 dni. Przed końcem pracy sprawdź plan dziś + 2 dni: puste okna, duplikaty, ERROR, ucięte opisy.
+- **TikTok (decyzja 9.12, konto 95 filmów / 0 obserwujących):** na TikTok idą tylko ciekawostki naukowe bez nazw leków, GLP-1, 💉 i słów o odchudzaniu; filmy o lekach tylko IG/FB/YouTube. Max 2 filmy dziennie na TikToku.
 - Przed końcem pracy sprawdź też 3 dni WSTECZ w `getScheduledPosts` (ERROR, brakująca sieć: rolka = IG+FB+TikTok+YouTube, karta = FB/IG) oraz kanał YouTube NA ŻYWO: `node tools/yt-audit.js UC6SpNvG1xyFkTTha0oIG7JQ` (kod 1 = duplikat filmu). Status PUBLISHED w Metricool nie dowodzi, że film jest dobry na platformie.
 
 ## Treść (twarde zasady)
