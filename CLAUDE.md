@@ -15,6 +15,7 @@ Właściciel pracuje na telefonie. Raporty po polsku, krótko, tylko wyniki.
 - Reklam: max 1 na platformę na tydzień (FB środa 14:15, IG sobota 20:15). Bez gwarancji zwrotu, opinie tylko prawdziwe i zatwierdzone.
 - Bez powtórek tematu z ostatnich 14 dni. Przed końcem pracy sprawdź plan dziś + 2 dni: puste okna, duplikaty, ERROR, ucięte opisy.
 - **TikTok (decyzja 9.12, konto 95 filmów / 0 obserwujących):** na TikTok idą tylko ciekawostki naukowe bez nazw leków, GLP-1, 💉 i słów o odchudzaniu; filmy o lekach tylko IG/FB/YouTube. Max 2 filmy dziennie na TikToku.
+- **Kontrola planu (od 10.12, obowiązkowa):** każdy odczyt `getScheduledPosts` (3 dni wstecz + 7 naprzód) zapisz do pliku i uruchom `python3 tools/plan-check.py <plik>`; kod 1 = naprawiasz każdą linię przed końcem pracy. Plan krótszy niż 5 dni naprzód = produkujesz kolejną partię.
 - Przed końcem pracy sprawdź też 3 dni WSTECZ w `getScheduledPosts` (ERROR, brakująca sieć: rolka = IG+FB+YouTube (+TikTok tylko ciekawostki), karta = DWA posty: FB 11:30/17:30/22:30 i IG 14:30/20:30/21:30; brak któregoś = dodaj od razu) oraz kanał YouTube NA ŻYWO: `node tools/yt-audit.js UC6SpNvG1xyFkTTha0oIG7JQ` (kod 1 = duplikat filmu). Status PUBLISHED w Metricool nie dowodzi, że film jest dobry na platformie.
 
 ## Treść (twarde zasady)
