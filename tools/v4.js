@@ -1354,6 +1354,11 @@ function vsPage(pair, L) {
   <p class="lede reveal">${esc(en ? `How ${na} and ${nb} differ: approval status, how they work, what the research shows and what to watch for. Facts from the catalog, with sources.` : `Czym różnią się ${na} i ${nb}: status, mechanizm, wyniki badań i na co uważać. Fakty z katalogu, ze źródłami.`)}</p>
 </div></section>
 <section><div class="wrap narrow">
+  <section class="blk reveal" style="border-left:4px solid currentColor;padding:12px 16px"><h2 class="kick">${en ? 'Key differences in short' : 'Najważniejsze różnice w skrócie'}</h2><ul>
+    <li><b>${esc(en ? 'Status' : 'Status')}:</b> <span><b>${esc(na)}:</b> ${esc(statusOf(a, en))}</span>; <span><b>${esc(nb)}:</b> ${esc(statusOf(b, en))}</span></li>
+    <li><b>${esc(t.how)}:</b> <span><b>${esc(na)}:</b> ${esc(f(a, 3) || '—')}</span> <span><b>${esc(nb)}:</b> ${esc(f(b, 3) || '—')}</span></li>
+    <li><b>${esc(t.use)}:</b> <span><b>${esc(na)}:</b> ${esc(f(a, 4) || '—')}</span> <span><b>${esc(nb)}:</b> ${esc(f(b, 4) || '—')}</span></li>
+  </ul></section>
   ${rows.map(([h, x, y]) => `<section class="blk reveal"><h2 class="kick">${esc(h)}</h2><div class="cols2"><p><b>${esc(na)}:</b> ${esc(x || '—')}</p><p><b>${esc(nb)}:</b> ${esc(y || '—')}</p></div></section>`).join('')}
   <p class="actions reveal"><a class="btn" href="../${cardPath(a, L)}">${esc(na)}${ARROW}</a> <a class="btn" href="../${cardPath(b, L)}">${esc(nb)}${ARROW}</a></p>
   ${srcs.length ? `<section class="blk reveal"><h2 class="kick">${esc(t.srcs)}</h2><ul class="srcs-list">${srcs.map(x => `<li><a href="${esc(x[1])}" rel="nofollow noopener" target="_blank">${esc(x[0])}</a></li>`).join('')}</ul></section>` : ''}
