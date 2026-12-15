@@ -39,6 +39,7 @@ Właściciel pracuje na telefonie. Raporty po polsku, krótko, tylko wyniki.
 - Start pracy: `git fetch origin main` i fast-forward (bez `pull`).
 
 ## Praca i raportowanie (zasady właściciela, obowiązują stale)
+- **Limit 5 h jest wspólny (decyzja właściciela 15.12, stała):** NIGDY kilku sesji równolegle. Wtorkowa paczka to jedna sesja, jeden tydzień (wtorek–wtorek), bez sesji potomnych.
 - **Wtorkowa paczka (decyzja właściciela 15.12, stała):** planuje TYLKO tydzień od środy do następnego wtorku 19:30 UK, nic dalej; jedna sesja, bez sesji potomnych.
 - Nie pytaj o zgodę. Publikujesz, planujesz i pushujesz sam, potem krótki raport. Pytaj tylko gdy potrzebne konto, hasło, płatność lub kliknięcie właściciela.
 - Nowe sesje: Sonnet 5.5, effort low. Jedno zadanie naraz, bez pętli odpytywania. Przy limicie 5 h ustaw `send_later` na odnowienie i zapisz stan w repo.
